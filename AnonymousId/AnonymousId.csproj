@@ -3,6 +3,7 @@
 	<PropertyGroup>
 		<TargetFramework>net11.0</TargetFramework>
 		<PackageId>Wakanda.AnonymousId</PackageId>
+		<PackageIconUrl>https://cdn.blackfacts.net/uploads/foundation/logos/favicon/android-chrome-192x192.png</PackageIconUrl>
 		<Authors>Alessandro Riperi, Ken Granderson</Authors>
 		<Description>Middleware for ASP.NET Core to enable the tracking of anonymous users</Description>
 		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
